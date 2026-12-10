@@ -1,4 +1,4 @@
-# Segundo Reto: Diseño de Métodos de Pago (Principios SOLID: O y L)
+# Diseño de Métodos de Pago (Principios SOLID: O y L)
 
 ## Contexto del problema
 Como equipo técnico encargado del módulo de pagos (escenario tipo Rappi), el objetivo era diseñar una arquitectura flexible que permita incorporar nuevos medios de pago sin tener que modificar la lógica central del procesador cada vez que surge una nueva opción, garantizando además que cualquier método pueda usarse de forma predecible y segura bajo un contrato común.
@@ -40,6 +40,12 @@ Para este diseño se definieron **5 métodos de pago** realistas y se identific�
 
 * **¿Qué deja O (Open/Closed)?**
   Permite que el sistema esté **abierto a la extensión y cerrado a la modificación**. Si mañana se necesita agregar un nuevo medio de pago (por ejemplo, Nequi o Daviplata), basta con crear una nueva clase que implemente `MetodoPago` (y las interfaces opcionales que apliquen) sin tocar una sola línea de `ProcesadorPagos`.
+
+---
+
+
+## 4. Diagrama de Clases?
+<img width="4378" height="1798" alt="mermaid-diagram-2026-12-10-120135" src="https://github.com/user-attachments/assets/ca150c0e-7a96-4b76-b8b4-84f7a0039ed2" />
 
 ---
 
