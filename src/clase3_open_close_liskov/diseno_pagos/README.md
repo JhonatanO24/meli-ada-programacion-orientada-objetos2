@@ -51,6 +51,4 @@ Para este diseño se definieron **5 métodos de pago** realistas y se identific�
 
 ## Hecho por
 
-* **Sarith**
-* **Emilio**
-* **Jhonatan**
+Emilio, Sarith, Jhonatan
